@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Produtos | Repara Smart - Celulares, Tablets e Acessórios em Campinas</title>
+    <meta name="description" content="Confira nosso estoque de celulares, tablets e acessórios. iPhone, Samsung, Xiaomi, Motorola novos e seminovos com garantia em Campinas.">
+    <meta name="keywords" content="comprar celular Campinas, iPhone Campinas, Samsung Campinas, Xiaomi Campinas, tablet Campinas, acessórios celular">
+    <meta name="author" content="Repara Smart">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://reparasmart.com.br/produtos">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://reparasmart.com.br/produtos">
+    <meta property="og:title" content="Produtos | Repara Smart - Celulares e Tablets em Campinas">
+    <meta property="og:description" content="Confira nosso estoque de celulares, tablets e acessórios com garantia em Campinas.">
+    <meta property="og:image" content="https://reparasmart.com.br/images/og-produtos.jpg">
+    <meta property="og:locale" content="pt_BR">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Product Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Produtos Repara Smart",
+        "description": "Celulares, tablets e acessórios disponíveis na Repara Smart em Campinas",
+        "url": "https://reparasmart.com.br/produtos"
+    }
+    </script>
+</head>
+<body class="produtos-page">
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Repara Smart - Página Inicial">
+                <span class="logo-icon">📱</span>
+                <span class="logo-text">Repara<span class="highlight">Smart</span></span>
+            </a>
+            
+            <nav class="nav" id="nav" aria-label="Navegação principal">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="index.html#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="index.html#categorias" class="nav-link">Categorias</a></li>
+                    <li><a href="produtos.html" class="nav-link active">Produtos</a></li>
+                    <li><a href="index.html#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="index.html#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="login.html" class="btn-login">
+                    <span>👤</span>
+                    Entrar
+                </a>
+                <a href="https://wa.me/5519997754502?text=Olá! Vim pelo site e gostaria de mais informações." class="header-cta" target="_blank" rel="noopener">
+                    <span>💬</span>
+                    WhatsApp
+                </a>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Início</a>
+                    <span>/</span>
+                    <span>Produtos</span>
+                </nav>
+                <h1 class="page-title">Nossos <strong>Produtos</strong></h1>
+                <p class="page-subtitle">
+                    Encontre o <strong>celular</strong>, <strong>tablet</strong> ou <strong>acessório</strong> 
+                    perfeito para você. Todos com garantia!
+                </p>
+            </div>
+        </section>
+
+        <!-- Produtos Section -->
+        <section class="produtos-section">
+            <div class="container">
+                <div class="produtos-layout">
+                    <!-- Filtros Sidebar -->
+                    <aside class="filtros-sidebar" id="filtrosSidebar">
+                        <div class="filtros-header">
+                            <h2>Filtros</h2>
+                            <button class="filtros-close" id="filtrosClose" aria-label="Fechar filtros">×</button>
+                        </div>
+                        
+                        <div class="filtro-group">
+                            <h3>Categoria</h3>
+                            <div class="filtro-options">
+                                <label class="filtro-option">
+                                    <input type="radio" name="categoria" value="todos" checked>
+                                    <span>Todos</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="radio" name="categoria" value="celulares">
+                                    <span>Celulares</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="radio" name="categoria" value="tablets">
+                                    <span>Tablets</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="radio" name="categoria" value="acessorios">
+                                    <span>Acessórios</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filtro-group">
+                            <h3>Marca</h3>
+                            <div class="filtro-options">
+                                <label class="filtro-option">
+                                    <input type="checkbox" name="marca" value="apple">
+                                    <span>Apple</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="checkbox" name="marca" value="samsung">
+                                    <span>Samsung</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="checkbox" name="marca" value="xiaomi">
+                                    <span>Xiaomi</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="checkbox" name="marca" value="motorola">
+                                    <span>Motorola</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="checkbox" name="marca" value="outros">
+                                    <span>Outros</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filtro-group">
+                            <h3>Condição</h3>
+                            <div class="filtro-options">
+                                <label class="filtro-option">
+                                    <input type="checkbox" name="condicao" value="novo">
+                                    <span>Novo</span>
+                                </label>
+                                <label class="filtro-option">
+                                    <input type="checkbox" name="condicao" value="seminovo">
+                                    <span>Seminovo</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filtro-group">
+                            <h3>Preço</h3>
+                            <div class="filtro-price">
+                                <input type="number" id="precoMin" placeholder="Mín" min="0">
+                                <span>até</span>
+                                <input type="number" id="precoMax" placeholder="Máx" min="0">
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary btn-full filtro-aplicar" id="aplicarFiltros">
+                            Aplicar Filtros
+                        </button>
+                        <button class="btn btn-secondary btn-full filtro-limpar" id="limparFiltros">
+                            Limpar Filtros
+                        </button>
+                    </aside>
+
+                    <!-- Produtos Grid -->
+                    <div class="produtos-main">
+                        <div class="produtos-toolbar">
+                            <button class="filtros-toggle" id="filtrosToggle">
+                                <span>🔍</span>
+                                Filtros
+                            </button>
+                            
+                            <div class="produtos-count">
+                                <span id="produtosCount">0</span> produtos encontrados
+                            </div>
+                            
+                            <div class="produtos-sort">
+                                <label for="ordenar">Ordenar:</label>
+                                <select id="ordenar">
+                                    <option value="relevancia">Relevância</option>
+                                    <option value="menor-preco">Menor Preço</option>
+                                    <option value="maior-preco">Maior Preço</option>
+                                    <option value="nome-az">Nome A-Z</option>
+                                    <option value="nome-za">Nome Z-A</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="produtos-grid" id="produtosGrid">
+                            <!-- Produtos serão inseridos via JavaScript -->
+                        </div>
+                        
+                        <div class="produtos-empty" id="produtosEmpty" style="display: none;">
+                            <span class="empty-icon">📦</span>
+                            <h3>Nenhum produto encontrado</h3>
+                            <p>Tente ajustar os filtros ou entre em contato conosco!</p>
+                            <a href="https://wa.me/5519997754502?text=Olá! Estou procurando um produto específico." class="btn btn-primary" target="_blank" rel="noopener">
+                                Falar no WhatsApp
+                            </a>
+                        </div>
+                        
+                        <div class="produtos-loading" id="produtosLoading">
+                            <div class="loading-spinner"></div>
+                            <p>Carregando produtos...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="produtos-cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Não encontrou o que procura?</h2>
+                    <p>Entre em contato e consulte disponibilidade de outros modelos!</p>
+                    <a href="https://wa.me/5519997754502?text=Olá! Estou procurando um produto que não encontrei no site." class="btn btn-primary btn-large" target="_blank" rel="noopener">
+                        <span class="whatsapp-icon">📲</span>
+                        Consultar Disponibilidade
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Produto -->
+    <div class="modal" id="produtoModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo do produto será inserido via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">📱</span>
+                        <span class="logo-text">Repara<span class="highlight">Smart</span></span>
+                    </a>
+                    <p>
+                        Sua loja de confiança para <strong>celulares</strong>, <strong>tablets</strong> e 
+                        <strong>acessórios</strong> em <strong>Campinas</strong> e região.
+                    </p>
+                </div>
+                
+                <nav class="footer-nav" aria-label="Links do rodapé">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="index.html#sobre">Sobre</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="index.html#contato">Contato</a></li>
+                    </ul>
+                </nav>
+                
+                <nav class="footer-nav" aria-label="Categorias">
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="produtos.html?categoria=celulares">Celulares</a></li>
+                        <li><a href="produtos.html?categoria=tablets">Tablets</a></li>
+                        <li><a href="produtos.html?categoria=acessorios">Acessórios</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <a href="https://wa.me/5519997754502" target="_blank" rel="noopener">
+                                📲 (19) 99775-4502
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+553332484439">
+                                📞 (33) 3248-4439
+                            </a>
+                        </li>
+                        <li>📍 Campinas, SP</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Repara Smart. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/5519997754502?text=Olá! Vi um produto no site e gostaria de mais informações." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener"
+       aria-label="Fale conosco pelo WhatsApp">
+        <span class="whatsapp-icon-float">💬</span>
+        <span class="whatsapp-text">WhatsApp</span>
+        <span class="whatsapp-pulse"></span>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>

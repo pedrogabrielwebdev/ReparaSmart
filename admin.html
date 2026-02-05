@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <title>Admin | Repara Smart - Gerenciamento de Estoque</title>
+    <meta name="robots" content="noindex, nofollow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Repara Smart - Voltar ao Site">
+                <span class="logo-icon">📱</span>
+                <span class="logo-text">Repara<span class="highlight">Smart</span></span>
+            </a>
+            <span class="admin-badge">Painel Admin</span>
+            <nav class="admin-nav">
+                <a href="index.html" class="admin-link">Ver Site</a>
+                <a href="produtos.html" class="admin-link">Ver Loja</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin-main">
+        <div class="container">
+            <!-- Admin Stats -->
+            <section class="admin-stats">
+                <div class="stat-card">
+                    <span class="stat-icon">📦</span>
+                    <div class="stat-info">
+                        <span class="stat-number" id="totalProdutos">0</span>
+                        <span class="stat-label">Total de Produtos</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">📱</span>
+                    <div class="stat-info">
+                        <span class="stat-number" id="totalCelulares">0</span>
+                        <span class="stat-label">Celulares</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">📲</span>
+                    <div class="stat-info">
+                        <span class="stat-number" id="totalTablets">0</span>
+                        <span class="stat-label">Tablets</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">🎧</span>
+                    <div class="stat-info">
+                        <span class="stat-number" id="totalAcessorios">0</span>
+                        <span class="stat-label">Acessórios</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="admin-layout">
+                <!-- Formulário de Produto -->
+                <section class="admin-form-section">
+                    <div class="admin-card">
+                        <header class="card-header">
+                            <h2 id="formTitle">➕ Adicionar Produto</h2>
+                        </header>
+                        <form class="admin-form" id="produtoForm">
+                            <input type="hidden" id="produtoId" value="">
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="produtoNome">Nome do Produto *</label>
+                                    <input type="text" id="produtoNome" required placeholder="Ex: iPhone 14 Pro Max 256GB">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row form-row-2">
+                                <div class="form-group">
+                                    <label for="produtoCategoria">Categoria *</label>
+                                    <select id="produtoCategoria" required>
+                                        <option value="">Selecione...</option>
+                                        <option value="celulares">Celulares</option>
+                                        <option value="tablets">Tablets</option>
+                                        <option value="acessorios">Acessórios</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="produtoMarca">Marca *</label>
+                                    <select id="produtoMarca" required>
+                                        <option value="">Selecione...</option>
+                                        <option value="apple">Apple</option>
+                                        <option value="samsung">Samsung</option>
+                                        <option value="xiaomi">Xiaomi</option>
+                                        <option value="motorola">Motorola</option>
+                                        <option value="outros">Outros</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row form-row-3">
+                                <div class="form-group">
+                                    <label for="produtoPreco">Preço (R$) *</label>
+                                    <input type="number" id="produtoPreco" required min="0" step="0.01" placeholder="0,00">
+                                </div>
+                                <div class="form-group">
+                                    <label for="produtoPrecoAntigo">Preço Antigo (R$)</label>
+                                    <input type="number" id="produtoPrecoAntigo" min="0" step="0.01" placeholder="Opcional">
+                                </div>
+                                <div class="form-group">
+                                    <label for="produtoEstoque">Estoque *</label>
+                                    <input type="number" id="produtoEstoque" required min="0" value="1" placeholder="Qtd">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row form-row-2">
+                                <div class="form-group">
+                                    <label for="produtoCondicao">Condição *</label>
+                                    <select id="produtoCondicao" required>
+                                        <option value="">Selecione...</option>
+                                        <option value="novo">Novo</option>
+                                        <option value="seminovo">Seminovo</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="produtoCor">Cor</label>
+                                    <input type="text" id="produtoCor" placeholder="Ex: Preto, Branco, Azul">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="produtoDescricao">Descrição</label>
+                                    <textarea id="produtoDescricao" rows="3" placeholder="Descreva o produto (especificações, estado, etc.)"></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="produtoImagem">URL da Imagem</label>
+                                    <input type="url" id="produtoImagem" placeholder="https://exemplo.com/imagem.jpg">
+                                    <small>Cole o link de uma imagem do produto</small>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group form-checkbox">
+                                    <label>
+                                        <input type="checkbox" id="produtoDestaque">
+                                        <span>Produto em Destaque</span>
+                                    </label>
+                                </div>
+                                <div class="form-group form-checkbox">
+                                    <label>
+                                        <input type="checkbox" id="produtoAtivo" checked>
+                                        <span>Produto Ativo (visível na loja)</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary" id="btnSalvar">
+                                    💾 Salvar Produto
+                                </button>
+                                <button type="button" class="btn btn-secondary" id="btnCancelar" style="display: none;">
+                                    ❌ Cancelar
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Lista de Produtos -->
+                <section class="admin-list-section">
+                    <div class="admin-card">
+                        <header class="card-header">
+                            <h2>📋 Produtos Cadastrados</h2>
+                            <div class="card-actions">
+                                <input type="text" id="buscarProduto" placeholder="Buscar produto..." class="search-input">
+                                <select id="filtroCategoria" class="filter-select">
+                                    <option value="">Todas Categorias</option>
+                                    <option value="celulares">Celulares</option>
+                                    <option value="tablets">Tablets</option>
+                                    <option value="acessorios">Acessórios</option>
+                                </select>
+                            </div>
+                        </header>
+                        
+                        <div class="admin-table-wrapper">
+                            <table class="admin-table" id="produtosTable">
+                                <thead>
+                                    <tr>
+                                        <th>Produto</th>
+                                        <th>Categoria</th>
+                                        <th>Preço</th>
+                                        <th>Estoque</th>
+                                        <th>Status</th>
+                                        <th>Ações</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="produtosTableBody">
+                                    <!-- Produtos serão inseridos via JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div class="admin-empty" id="adminEmpty" style="display: none;">
+                            <span class="empty-icon">📦</span>
+                            <h3>Nenhum produto cadastrado</h3>
+                            <p>Use o formulário ao lado para adicionar produtos.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Ações em Massa -->
+                    <div class="admin-card admin-actions-card">
+                        <h3>⚙️ Ações</h3>
+                        <div class="admin-bulk-actions">
+                            <button class="btn btn-secondary" id="exportarProdutos">
+                                📥 Exportar JSON
+                            </button>
+                            <button class="btn btn-secondary" id="importarProdutos">
+                                📤 Importar JSON
+                            </button>
+                            <input type="file" id="importarFile" accept=".json" style="display: none;">
+                            <button class="btn btn-danger" id="limparTodos">
+                                🗑️ Limpar Tudo
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal de Confirmação -->
+    <div class="modal" id="confirmModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-small">
+            <div class="modal-body">
+                <span class="modal-icon">⚠️</span>
+                <h3 id="confirmTitle">Confirmar Ação</h3>
+                <p id="confirmMessage">Tem certeza que deseja realizar esta ação?</p>
+                <div class="modal-actions">
+                    <button class="btn btn-secondary" id="confirmCancel">Cancelar</button>
+                    <button class="btn btn-danger" id="confirmOk">Confirmar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>

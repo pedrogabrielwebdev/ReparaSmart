@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <title>Login | Repara Smart - Acesse sua Conta</title>
+    <meta name="description" content="Faça login ou crie sua conta na Repara Smart. Acesse ofertas exclusivas em celulares, tablets e acessórios em Campinas.">
+    <meta name="robots" content="noindex, nofollow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <!-- Lado Esquerdo - Branding -->
+        <aside class="auth-branding">
+            <div class="auth-branding-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">📱</span>
+                    <span class="logo-text">Repara<span class="highlight">Smart</span></span>
+                </a>
+                
+                <div class="auth-branding-text">
+                    <h1>Bem-vindo à <span class="highlight">Repara Smart</span></h1>
+                    <p>Sua loja de confiança para celulares, tablets e acessórios em Campinas e região.</p>
+                </div>
+                
+                <ul class="auth-features">
+                    <li>
+                        <span class="feature-check">✓</span>
+                        <span>Acesso a ofertas exclusivas</span>
+                    </li>
+                    <li>
+                        <span class="feature-check">✓</span>
+                        <span>Acompanhe seus pedidos</span>
+                    </li>
+                    <li>
+                        <span class="feature-check">✓</span>
+                        <span>Histórico de compras</span>
+                    </li>
+                    <li>
+                        <span class="feature-check">✓</span>
+                        <span>Atendimento prioritário</span>
+                    </li>
+                </ul>
+                
+                <div class="auth-branding-footer">
+                    <p>© 2025 Repara Smart. Todos os direitos reservados.</p>
+                </div>
+            </div>
+            <div class="auth-branding-bg"></div>
+        </aside>
+        
+        <!-- Lado Direito - Formulários -->
+        <main class="auth-main">
+            <div class="auth-forms-wrapper">
+                <!-- Tabs de navegação -->
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Entrar</button>
+                    <button class="auth-tab" data-tab="cadastro">Criar Conta</button>
+                </div>
+                
+                <!-- Formulário de Login -->
+                <form class="auth-form active" id="loginForm" data-form="login">
+                    <div class="auth-form-header">
+                        <h2>Entrar na sua conta</h2>
+                        <p>Digite suas credenciais para acessar</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="loginEmail">E-mail</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">📧</span>
+                            <input type="email" id="loginEmail" name="email" required placeholder="seu@email.com" autocomplete="email">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="loginSenha">Senha</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">🔒</span>
+                            <input type="password" id="loginSenha" name="senha" required placeholder="Digite sua senha" autocomplete="current-password">
+                            <button type="button" class="toggle-password" aria-label="Mostrar senha">👁️</button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" name="lembrar" id="lembrar">
+                            <span class="checkmark"></span>
+                            <span>Lembrar de mim</span>
+                        </label>
+                        <a href="#" class="forgot-link">Esqueci minha senha</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full btn-large">
+                        Entrar
+                        <span class="btn-arrow">→</span>
+                    </button>
+                    
+                    <p class="auth-switch">
+                        Não tem uma conta? 
+                        <button type="button" class="switch-form" data-target="cadastro">Criar conta</button>
+                    </p>
+                </form>
+                
+                <!-- Formulário de Cadastro -->
+                <form class="auth-form" id="cadastroForm" data-form="cadastro">
+                    <div class="auth-form-header">
+                        <h2>Criar nova conta</h2>
+                        <p>Preencha os dados para se cadastrar</p>
+                    </div>
+                    
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="cadastroNome">Nome</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">👤</span>
+                                <input type="text" id="cadastroNome" name="nome" required placeholder="Seu nome" autocomplete="given-name">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cadastroSobrenome">Sobrenome</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">👤</span>
+                                <input type="text" id="cadastroSobrenome" name="sobrenome" required placeholder="Seu sobrenome" autocomplete="family-name">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cadastroEmail">E-mail</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">📧</span>
+                            <input type="email" id="cadastroEmail" name="email" required placeholder="seu@email.com" autocomplete="email">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cadastroTelefone">WhatsApp</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">📱</span>
+                            <input type="tel" id="cadastroTelefone" name="telefone" required placeholder="(19) 99999-9999" autocomplete="tel">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cadastroSenha">Senha</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">🔒</span>
+                            <input type="password" id="cadastroSenha" name="senha" required placeholder="Mínimo 6 caracteres" autocomplete="new-password" minlength="6">
+                            <button type="button" class="toggle-password" aria-label="Mostrar senha">👁️</button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cadastroConfirmarSenha">Confirmar Senha</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">🔒</span>
+                            <input type="password" id="cadastroConfirmarSenha" name="confirmarSenha" required placeholder="Repita a senha" autocomplete="new-password">
+                            <button type="button" class="toggle-password" aria-label="Mostrar senha">👁️</button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" name="termos" id="termos" required>
+                            <span class="checkmark"></span>
+                            <span>Concordo com os <a href="#">Termos de Uso</a> e <a href="#">Política de Privacidade</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full btn-large">
+                        Criar Conta
+                        <span class="btn-arrow">→</span>
+                    </button>
+                    
+                    <p class="auth-switch">
+                        Já tem uma conta? 
+                        <button type="button" class="switch-form" data-target="login">Entrar</button>
+                    </p>
+                </form>
+            </div>
+            
+            <!-- Link para voltar -->
+            <a href="index.html" class="back-to-home">
+                <span>←</span> Voltar para o site
+            </a>
+        </main>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>
